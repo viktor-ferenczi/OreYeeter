@@ -17,7 +17,7 @@ Shared/          engine neutral core, compiled into both plugins (game assemblie
   PlayerOreStore.cs  per player json files   GridUtils.cs   look-at grid lookup
 TorchPlugin/     Torch host: plugin class, WPF config UI, [Category("ore")] commands, native patch
 ServerPlugin/    Magnetar host: IPlugin, PluginSdk config + [CommandRoot("ore")] commands, Harmony patch
-OreYeeter.xml    MagnetarHub descriptor (fill in the TODOs when publishing)
+OreYeeter.xml    Magnetar Hub descriptor (fill in the TODOs when publishing)
 Build/           OreYeeter.zip for Torch, written by the Torch build
 ```
 Rules for `Shared/`: no Torch, NLog, Harmony or PluginSdk references, C# 8 syntax at most (the Torch project is limited
